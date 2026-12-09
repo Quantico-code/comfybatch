@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfybatch"
+version = "0.1.0"
+description = "Batch image generation through a local ComfyUI server."
+requires-python = ">=3.9"
+license = {text = "The No-Selling Licence v1.0"}
+authors = [{name = "Quanti"}]
+
+[project.scripts]
+comfybatch = "comfybatch:main"
+
+[tool.setuptools]
+py-modules = ["comfybatch"]
